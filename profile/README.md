@@ -41,18 +41,21 @@
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://github.com/openara-ai/msa-ranker"><img src="./assets/card-msa-ranker.svg" width="100%" alt="Search results before and after the learned ranker"></a>
       <h3>MSA Ranker</h3>
       <p><sub>TRAINING, ADAPTATION &amp; MLOPS</sub></p>
       <p>Learning-to-rank system that improves search quality through product interactions and evaluation.</p>
       <p><a href="https://github.com/openara-ai/msa-ranker"><b>Source code →</b></a></p>
     </td>
     <td width="33%" valign="top">
+      <a href="https://openara-ai.github.io/finboard/eval-ledger.html"><img src="./assets/card-finboard-evals.svg" width="100%" alt="Finboard Evals checks: capability selection, multi-turn context, grounded narration"></a>
       <h3>Finboard Evals</h3>
       <p><sub>QUALITY EVALUATION</sub></p>
       <p>Evaluation infrastructure for measuring local AI assistant reliability.</p>
       <p><a href="https://openara-ai.github.io/finboard/eval-ledger.html"><b>Evaluation ledger →</b></a></p>
     </td>
     <td width="33%" valign="top">
+      <a href="https://theagenticnotes.substack.com"><img src="./assets/card-agentic.jpg" width="100%" alt="The Media Search Agent development workflow: twelve steps from a human idea to publication"></a>
       <h3>Agentic engineering</h3>
       <p><sub>HUMAN-LED, AI-ASSISTED</sub></p>
       <p>Developed using AI coding agents, with human oversight of design, implementation, review and validation.</p>
