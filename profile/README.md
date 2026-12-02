@@ -62,5 +62,5 @@
 </table>
 
 <p align="center">
-  <sub>Created and maintained by <a href="https://www.linkedin.com/in/kumarrajeev1">Kumar Rajeev</a> · <a href="https://openara.ai">openara.ai</a> · <a href="https://www.linkedin.com/company/openara/">LinkedIn</a> · <a href="https://x.com/openara_ai">X</a></sub>
+  <sub>Created and maintained by <a href="https://www.linkedin.com/in/kumarrajeev1">Kumar Rajeev</a> · <a href="https://openara.ai">openara.ai</a> · <a href="https://theagenticnotes.substack.com">Substack</a> · <a href="https://www.linkedin.com/company/openara/">LinkedIn</a> · <a href="https://x.com/openara_ai">X</a></sub>
 </p>
