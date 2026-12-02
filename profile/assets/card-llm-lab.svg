@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="LLM Lab: one recorded request took 5,637 ms from request to last token: hand-off 125 ms, prompt processing 2,612 ms, token generation 2,892 ms. qwen2.5:14b on Apple M5 Pro.">
+<rect width="800" height="500" fill="#06111f"/><g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="48" y="84" font-size="30" font-weight="700" letter-spacing="3" fill="#3ad3a4">LATENCY BREAKDOWN</text>
+<text x="48" y="196" font-size="100" font-weight="700" fill="#fff">5,637 ms</text>
+<text x="48" y="244" font-size="30" fill="#9fb3c8">request to last token, one recorded run</text>
+<rect x="48" y="290" width="15.6" height="84" fill="#5b7592"/>
+<rect x="63.6" y="290" width="326.2" height="84" fill="#3ad3a4"/>
+<rect x="391.8" y="290" width="360.2" height="84" fill="#1a8f6c"/>
+<text x="226.7" y="326" font-size="26" font-weight="700" fill="#052119" text-anchor="middle">Prompt processing</text>
+<text x="226.7" y="358" font-size="26" fill="#052119" text-anchor="middle">2,612 ms</text>
+<text x="570.9" y="326" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">Token generation</text>
+<text x="570.9" y="358" font-size="26" fill="#fff" text-anchor="middle">2,892 ms</text>
+<text x="48" y="444" font-size="28" fill="#9fb3c8">qwen2.5:14b · Apple M5 Pro</text>
+</g></svg>
